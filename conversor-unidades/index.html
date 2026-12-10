@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora de MRU</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="js.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p>Física · Punto C.7</p>
+      <h1>Movimiento Rectilíneo Uniforme(MRU)</h1>
+    </header>
+
+    <form>
+      <p id="instrucciones">
+        Ingresa dos valores y deja la incógnita en blanco.
+        Elige la unidad de cada campo, incluida la del resultado.
+      </p>
+
+      <div class="campo">
+        <label for="desplazamiento">Desplazamiento (Δx)</label>
+        <div class="campo__controles">
+          <input id="desplazamiento" type="text" inputmode="decimal" aria-describedby="instrucciones">
+          <select aria-label="Unidad de desplazamiento">
+            <option value="1">m</option>
+            <option value="1000">km</option>
+            <option value="0.01">cm</option>
+            <option value="0.001">mm</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="campo">
+        <label for="velocidad">Velocidad (v)</label>
+        <div class="campo__controles">
+          <input id="velocidad" type="text" inputmode="decimal" aria-describedby="instrucciones">
+          <select aria-label="Unidad de velocidad">
+            <option value="1">m/s</option>
+            <option value="0.2777777777777778">km/h</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="campo">
+        <label for="tiempo">Tiempo (t)</label>
+        <div class="campo__controles">
+          <input id="tiempo" type="text" inputmode="decimal" aria-describedby="instrucciones">
+          <select aria-label="Unidad de tiempo">
+            <option value="1">s</option>
+            <option value="60">min</option>
+            <option value="3600">h</option>
+          </select>
+        </div>
+      </div>
+
+      <button type="submit">Calcular</button>
+      <output aria-label="Resultado" aria-live="polite"></output>
+    </form>
+
+    <section class="referencia" aria-labelledby="titulo-ecuaciones">
+      <h2 id="titulo-ecuaciones">Ecuaciones del MRU</h2>
+      <ul>
+        <li><strong>Desplazamiento:</strong> Δx = v × t</li>
+        <li><strong>Velocidad:</strong> v = Δx ÷ t</li>
+        <li><strong>Tiempo:</strong> t = Δx ÷ v</li>
+      </ul>
+      <p>
+        
+      </p>
+    </section>
+  </main>
+</body>
+</html>

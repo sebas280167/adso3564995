@@ -7,6 +7,60 @@ body {
     font-family: Poppins;
     min-height: 100dvh;
 
+    &.js {
+        background: linear-gradient(135deg, #ffea00, #ffb800);
+        background-attachment: fixed;
+        color: #f7df1e;
+
+        main {
+            background: linear-gradient(145deg, #292609, #111);
+
+            header.mmenu {
+                h1 {
+                    border-bottom: 2px solid #f7df1e;
+                }
+
+                img {
+                    border-color: #f7df1e;
+                }
+
+                h3 {
+                    color: #f7df1e;
+                }
+            }
+
+            section {
+                background-color: #171717cc;
+
+                h3.subtitle {
+                    border-bottom-color: #f7df1e;
+                }
+
+                p,
+                ul,
+                ol {
+                    color: #fff;
+                }
+            }
+
+            menu.mmenu {
+                a:is(:link, :visited) {
+                    color: #fff;
+
+                    &:hover {
+                        background-color: #f7df1e;
+                        color: #171717;
+                    }
+
+                    span {
+                        background-color: #f7df1e;
+                        color: #171717;
+                    }
+                }
+            }
+        }
+    }
+
     &.html {
         background: linear-gradient(to top, #e44d26, #1f0a05);
         background-attachment: fixed;
